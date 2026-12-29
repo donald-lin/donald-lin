@@ -12,7 +12,7 @@ Incoming MEng in Computer Engineering at the University of Cincinnati (Spring 20
 | --- | --- | --- |
 | [Fall detection on a quadruped robot](https://github.com/donald-lin/edge-ai-rescue-robot) | When someone falls and the tracker changes their ID, how can recent positions help prevent a missed alert? | [12 s video](https://www.youtube.com/watch?v=PV0XC2tC0Ik) · [Python replay](https://github.com/donald-lin/edge-ai-rescue-robot/blob/main/replay.py) |
 | [Industrial gauge inspection](https://github.com/donald-lin/industrial-gauge-inspection) | How can the reader distinguish the needle tip from its counterweight and withhold an unreliable reading? | [22 s video](https://youtu.be/6RnczEzJYv0) · [Lab and plant results](https://github.com/donald-lin/industrial-gauge-inspection#what-the-physical-tests-showed) |
-| [Driver monitoring](https://github.com/donald-lin/yolo-dms-smoke) | A short gap tolerance caught more phone use. Why did it also trigger alarms when the driver took a drink? | [18 s video](https://github.com/donald-lin/yolo-dms-smoke/blob/main/demo/driver-monitoring.mp4) · [Compare alert rules](https://github.com/donald-lin/yolo-dms-smoke#indoor-trials) |
+| [Driver monitoring](https://github.com/donald-lin/yolo-dms-smoke) | A short gap tolerance caught more phone use. Why did it also trigger alarms when the driver took a drink? | [18 s demo](https://github.com/donald-lin/yolo-dms-smoke#video-demo) · [Compare alert rules](https://github.com/donald-lin/yolo-dms-smoke#indoor-trials) |
 
 ## Why was our robot stuck at 18 FPS?
 
