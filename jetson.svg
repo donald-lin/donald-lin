@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 236" width="1000" height="236" role="img" aria-labelledby="title desc">
+  <title id="title">Rescue robot vision throughput on Jetson Orin Nano</title>
+  <desc id="desc">On this robot, throughput rose from 18 frames per second to between 34 and 40 with two OpenMP threads and passive waiting. The hatched section shows the observed range.</desc>
+  <defs>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="10" height="10">
+      <path d="M-2 2L2-2M0 10L10 0M8 12L12 8" stroke="#63e6c1" stroke-width="4"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="236" rx="14" fill="#0b1c28"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g font-size="19" letter-spacing="2" font-weight="bold">
+      <text x="32" y="39" fill="#75ebca">JETSON ORIN NANO</text>
+      <text x="968" y="39" text-anchor="end" fill="#d4e3ed">RESCUE ROBOT  /  VISION</text>
+    </g>
+    <path d="M32 58H968" stroke="#375060"/>
+    <path d="M272 78V191M402 78V191M532 78V191M662 78V191M792 78V191" stroke="#314857"/>
+    <g fill="#e6edf3" font-size="25">
+      <text x="32" y="111">Busy waiting</text>
+      <text x="32" y="173">Passive · 2 threads</text>
+    </g>
+    <rect x="272" y="89" width="234" height="26" rx="3" fill="#92aabc"/>
+    <rect x="272" y="151" width="442" height="26" rx="3" fill="#63e6c1"/>
+    <rect x="714" y="151" width="78" height="26" fill="url(#hatch)"/>
+    <g font-weight="bold" font-size="26">
+      <text x="524" y="111" fill="#f2f7fb">18 FPS</text>
+      <text x="810" y="173" fill="#75ebca">34–40 FPS</text>
+    </g>
+    <g fill="#aec6d5" font-size="18" text-anchor="middle">
+      <text x="272" y="216">0</text><text x="402" y="216">10</text>
+      <text x="532" y="216">20</text><text x="662" y="216">30</text><text x="792" y="216">40</text>
+    </g>
+  </g>
+</svg>
