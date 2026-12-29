@@ -8,6 +8,9 @@ Incoming MEng in Computer Engineering at the University of Cincinnati (Spring 20
 
 ## Why was our robot stuck at 18 FPS?
 
+[Watch the fall detection demo (12 s)](https://www.youtube.com/watch?v=PV0XC2tC0Ik) · [Replay the tracking logic](https://github.com/donald-lin/edge-ai-rescue-robot)<br>
+[Watch the gauge inspection (22 s)](https://youtu.be/6RnczEzJYv0) · [Explore the monitoring lab](https://github.com/donald-lin/robot-monitoring-lab)
+
 The CPU was at 97% while the GPU was at 25%. OpenMP workers were spinning between inference calls. On our rescue robot, switching to passive waiting and limiting OpenMP to two threads raised throughput from **18 to 34–40 FPS**.
 
 [![On our Jetson Orin Nano, vision throughput rose from 18 to 34–40 FPS after changing OpenMP settings.](./jetson.svg)](https://github.com/donald-lin/physical-ai-doctor#why-these-checks)
